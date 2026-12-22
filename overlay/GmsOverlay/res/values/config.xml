@@ -152,4 +152,8 @@
 
     <!-- Intent action of the default QR code scanner component  -->
     <string name="config_defaultQrCodeComponentIntentAction">com.google.android.gms.mlkit_barcode_ui.SCAN_QR_CODE</string>
+
+    <!-- List of certificate to be used for font fs-verity integrity verification -->
+    <string-array name="config_fontManagerServiceCerts" translatable="false">
+        <item>/product/etc/security/fsverity/gms_fsverity_cert.der</item>
 </resources>
