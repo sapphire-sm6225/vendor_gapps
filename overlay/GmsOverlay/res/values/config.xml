@@ -156,4 +156,7 @@
     <!-- List of certificate to be used for font fs-verity integrity verification -->
     <string-array name="config_fontManagerServiceCerts" translatable="false">
         <item>/product/etc/security/fsverity/gms_fsverity_cert.der</item>
+        
+    <!-- The package name of the allowlist provider service -->
+    <string name="config_allowlistProviderServicePackage">com.google.android.gms</string>
 </resources>
