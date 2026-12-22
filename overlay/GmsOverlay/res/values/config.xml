@@ -156,7 +156,60 @@
     <!-- List of certificate to be used for font fs-verity integrity verification -->
     <string-array name="config_fontManagerServiceCerts" translatable="false">
         <item>/product/etc/security/fsverity/gms_fsverity_cert.der</item>
+    </string-array>
         
     <!-- The package name of the allowlist provider service -->
     <string name="config_allowlistProviderServicePackage">com.google.android.gms</string>
+
+    <!-- Defines the default allowlist of package names for preloaded agents authorized to use App
+         Function features. This static list operates as a fallback allowlist in case the
+         updatable allowlist is not available. -->
+    <string-array name="config_defaultAppFunctionAgentAllowlist" translatable="false">
+        <item>com.google.android.googlequicksearchbox</item>
+    </string-array>
+
+    <!-- Power, Location & Activity Recognition -->
+    <bool name="config_enableAutoPowerModes">true</bool>
+    <bool name="config_enablePrimaryLocationTimeZoneProvider">true</bool>
+    <string name="config_primaryLocationTimeZoneProviderPackageName" translatable="false">com.google.android.gms</string>
+    <string name="config_defaultNetworkRecommendationProviderPackage" translatable="false">com.google.android.gms</string>
+    <string-array name="config_locationProviderPackageNames" translatable="false">
+        <item>com.google.android.gms</item>
+        <item>com.android.location.fused</item>
+    </string-array>
+    <string name="config_systemActivityRecognizer" translatable="false">com.google.android.gms</string>
+
+    <!-- Autofill, Credential UI & DeviceConfig -->
+    <string name="config_defaultAutofillService" translatable="false">com.google.android.gms/.autofill.service.AutofillService</string>
+    <string name="config_oemCredentialManagerDialogComponent" translatable="false">com.google.android.gms/.identitycredentials.ui.CredentialChooserActivity</string>
+    <string name="config_deviceConfiguratorPackageName" translatable="false">com.google.android.gms</string>
+
+    <!-- Quick Share, Shared Connectivity & Companion -->
+    <string name="config_defaultNearbySharingComponent" translatable="false">com.google.android.gms/com.google.android.gms.nearby.sharing.send.SendActivity</string>
+    <string name="config_sharedConnectivityServicePackage" translatable="false">com.google.android.gms</string>
+    <string name="config_sharedConnectivityServiceIntentAction" translatable="false">com.google.android.gms.magictether.BIND</string>
+    <string name="config_systemCompanionDeviceProvider" translatable="false">com.google.android.gms</string>
+    <string name="config_systemCallStreaming" translatable="false">com.google.android.gms</string>
+
+    <!-- Integrity, Security & Identity Check -->
+    <string-array name="config_integrityRuleProviderPackages" translatable="false">
+        <item>com.android.vending</item>
+        <item>com.google.android.gms</item>
+    </string-array>
+    <string name="config_systemDependencyInstaller" translatable="false">com.google.android.gms</string>
+    <string name="identity_check_settings_action" translatable="false">com.google.android.gms.personalsafety.settings.IDENTITY_CHECK_SWITCH</string>
+    <string name="identity_check_settings_package_name" translatable="false">com.google.android.gms</string>
+    <string name="config_intrusionDetectionEventTransport" translatable="false">com.google.android.gms/.intrusiondetection.service.IntrusionDetectionEventTransportService</string>
+    <string name="trusted_location_settings_action" translatable="false">com.google.android.gms.significantplaces.settings.TRUSTED_PLACES_SETTINGS</string>
+    <string name="config_help_url_action_disabled_by_advanced_protection" translatable="false">intent:#Intent;action=com.google.android.gms.settings.ADVANCED_PROTECTION;package=com.google.android.gms;end</string>
+    <bool name="config_settingsHelpLinksEnabled">true</bool>
+
+    <!-- Wellbeing & Notification Listeners -->
+    <string name="config_defaultListenerAccessPackages" translatable="false">com.android.launcher3:com.google.android.setupwizard</string>
+    <string-array name="config_appInteractionDeviceAssistancePackages" translatable="false">
+        <item>com.android.settings</item>
+        <item>com.android.permissioncontroller</item>
+        <item>com.google.android.apps.wellbeing</item>
+    </string-array>
+
 </resources>
